@@ -1,0 +1,254 @@
+{
+  "baseline_book_report_camus": {
+    "chars_total": 749,
+    "chars_no_space": 566,
+    "sentences": 11,
+    "mean_sent_chars": 51.5,
+    "std_sent_chars": 10.6,
+    "burstiness_cv": 0.206,
+    "short_sents_le25": 0,
+    "long_sents_ge55": 5,
+    "comma_per_100_chars": 1.06,
+    "comma_calques": 3,
+    "ending_entropy_norm": 0.737,
+    "ending_3syl_entropy_norm": 0.79,
+    "max_ending_run": 2,
+    "ttr": 0.868,
+    "guiraud_r": 11.71,
+    "trigram_repetition": 0.07,
+    "banned_transitions": [
+      "결론적으로",
+      "또한",
+      "그러나"
+    ],
+    "translationese_count": 10,
+    "translationese_samples": [
+      "를 통해",
+      "을 통해",
+      "이러한 ",
+      "이를 통해",
+      "시사하는 바",
+      "깊은 인상",
+      "면밀히",
+      "라고 할 수 있"
+    ],
+    "heavy_genitive_sents": 4,
+    "nuanced_korean_markers": [],
+    "ai_risk_proxy_pct": 63.5,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 246,
+        "burstiness_cv": 0.268,
+        "comma_per_100": 1.59,
+        "end_ent": 0.75,
+        "calques": 3,
+        "risk_pct": 37.4
+      },
+      {
+        "block": 2,
+        "chars": 292,
+        "burstiness_cv": 0.144,
+        "comma_per_100": 0.9,
+        "end_ent": 1.0,
+        "calques": 3,
+        "risk_pct": 44.0
+      },
+      {
+        "block": 3,
+        "chars": 207,
+        "burstiness_cv": 0.246,
+        "comma_per_100": 0.64,
+        "end_ent": 1.0,
+        "calques": 4,
+        "risk_pct": 36.1
+      }
+    ],
+    "max_block_risk_pct": 44.0
+  },
+  "humanized_book_report_camus_v1": {
+    "chars_total": 826,
+    "chars_no_space": 616,
+    "sentences": 14,
+    "mean_sent_chars": 44,
+    "std_sent_chars": 19.3,
+    "burstiness_cv": 0.438,
+    "short_sents_le25": 2,
+    "long_sents_ge55": 3,
+    "comma_per_100_chars": 0.32,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.911,
+    "ending_3syl_entropy_norm": 1.0,
+    "max_ending_run": 1,
+    "ttr": 0.962,
+    "guiraud_r": 13.9,
+    "trigram_repetition": 0.027,
+    "banned_transitions": [
+      "게다가"
+    ],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [
+      "대로",
+      "셈이다",
+      "편이다",
+      "유독",
+      "막상"
+    ],
+    "ai_risk_proxy_pct": 0.0,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 243,
+        "burstiness_cv": 0.441,
+        "comma_per_100": 0.0,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 4.7
+      },
+      {
+        "block": 2,
+        "chars": 303,
+        "burstiness_cv": 0.489,
+        "comma_per_100": 0.44,
+        "end_ent": 0.828,
+        "calques": 0,
+        "risk_pct": 0.0
+      },
+      {
+        "block": 3,
+        "chars": 276,
+        "burstiness_cv": 0.404,
+        "comma_per_100": 0.48,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      }
+    ],
+    "max_block_risk_pct": 4.7
+  },
+  "baseline_essay_ai_edu": {
+    "chars_total": 629,
+    "chars_no_space": 475,
+    "sentences": 9,
+    "mean_sent_chars": 52.8,
+    "std_sent_chars": 10.8,
+    "burstiness_cv": 0.204,
+    "short_sents_le25": 0,
+    "long_sents_ge55": 4,
+    "comma_per_100_chars": 1.68,
+    "comma_calques": 3,
+    "ending_entropy_norm": 0.523,
+    "ending_3syl_entropy_norm": 0.593,
+    "max_ending_run": 3,
+    "ttr": 0.902,
+    "guiraud_r": 11.16,
+    "trigram_repetition": 0.032,
+    "banned_transitions": [
+      "결론적으로",
+      "따라서",
+      "그러나"
+    ],
+    "translationese_count": 6,
+    "translationese_samples": [
+      "를 통해",
+      "이러한 ",
+      "부각되",
+      "기여하",
+      "라고 할 수 있",
+      "할 수 있다"
+    ],
+    "heavy_genitive_sents": 2,
+    "nuanced_korean_markers": [],
+    "ai_risk_proxy_pct": 78.0,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 196,
+        "burstiness_cv": 0.222,
+        "comma_per_100": 1.35,
+        "end_ent": -0.0,
+        "calques": 2,
+        "risk_pct": 50.6
+      },
+      {
+        "block": 2,
+        "chars": 257,
+        "burstiness_cv": 0.155,
+        "comma_per_100": 2.03,
+        "end_ent": 0.75,
+        "calques": 1,
+        "risk_pct": 43.2
+      },
+      {
+        "block": 3,
+        "chars": 172,
+        "burstiness_cv": 0.174,
+        "comma_per_100": 1.54,
+        "end_ent": 1.0,
+        "calques": 3,
+        "risk_pct": 42.6
+      }
+    ],
+    "max_block_risk_pct": 50.6
+  },
+  "humanized_essay_ai_edu_v1": {
+    "chars_total": 620,
+    "chars_no_space": 452,
+    "sentences": 10,
+    "mean_sent_chars": 45.2,
+    "std_sent_chars": 19.2,
+    "burstiness_cv": 0.424,
+    "short_sents_le25": 2,
+    "long_sents_ge55": 4,
+    "comma_per_100_chars": 0.66,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.94,
+    "ending_3syl_entropy_norm": 1.0,
+    "max_ending_run": 1,
+    "ttr": 0.958,
+    "guiraud_r": 12.38,
+    "trigram_repetition": 0.009,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [
+      "밖에",
+      "대로",
+      "정작"
+    ],
+    "ai_risk_proxy_pct": 0.0,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 190,
+        "burstiness_cv": 0.164,
+        "comma_per_100": 0.71,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 20.5
+      },
+      {
+        "block": 2,
+        "chars": 236,
+        "burstiness_cv": 0.601,
+        "comma_per_100": 0.58,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      },
+      {
+        "block": 3,
+        "chars": 190,
+        "burstiness_cv": 0.514,
+        "comma_per_100": 0.71,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      }
+    ],
+    "max_block_risk_pct": 20.5
+  }
+}

@@ -1,0 +1,12 @@
+# Local caches, temp dirs, and Python artifacts
+.cache/
+.tmp/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment / session helper files
+ANTIGRAVITY_STABILITY_RULES.md
+.DS_Store
+Thumbs.db

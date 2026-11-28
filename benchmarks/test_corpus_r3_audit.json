@@ -1,0 +1,215 @@
+{
+  "r3_test_a_camus_noncanonical": {
+    "chars_total": 866,
+    "chars_no_space": 637,
+    "sentences": 13,
+    "mean_sent_chars": 49,
+    "std_sent_chars": 18.9,
+    "burstiness_cv": 0.385,
+    "short_sents_le25": 1,
+    "long_sents_ge55": 5,
+    "comma_per_100_chars": 0.78,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.735,
+    "ending_3syl_entropy_norm": 1.0,
+    "max_ending_run": 2,
+    "ttr": 0.956,
+    "guiraud_r": 14.44,
+    "trigram_repetition": 0.016,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [
+      "밖에",
+      "대로",
+      "유독",
+      "막상",
+      "정작"
+    ],
+    "ai_risk_proxy_pct": 0.0,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 277,
+        "burstiness_cv": 0.566,
+        "comma_per_100": 0.49,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      },
+      {
+        "block": 2,
+        "chars": 275,
+        "burstiness_cv": 0.209,
+        "comma_per_100": 1.0,
+        "end_ent": 0.75,
+        "calques": 0,
+        "risk_pct": 19.6
+      },
+      {
+        "block": 3,
+        "chars": 310,
+        "burstiness_cv": 0.397,
+        "comma_per_100": 0.86,
+        "end_ent": 0.828,
+        "calques": 0,
+        "risk_pct": 0.0
+      }
+    ],
+    "max_block_risk_pct": 19.6
+  },
+  "r3_test_b_essay_concrete": {
+    "chars_total": 716,
+    "chars_no_space": 525,
+    "sentences": 14,
+    "mean_sent_chars": 37.5,
+    "std_sent_chars": 14.4,
+    "burstiness_cv": 0.385,
+    "short_sents_le25": 3,
+    "long_sents_ge55": 2,
+    "comma_per_100_chars": 0.76,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.962,
+    "ending_3syl_entropy_norm": 0.962,
+    "max_ending_run": 1,
+    "ttr": 0.958,
+    "guiraud_r": 13.2,
+    "trigram_repetition": 0.01,
+    "banned_transitions": [],
+    "translationese_count": 1,
+    "translationese_samples": [
+      "시키는"
+    ],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [
+      "밖에"
+    ],
+    "ai_risk_proxy_pct": 0.7,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 252,
+        "burstiness_cv": 0.438,
+        "comma_per_100": 0.52,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.9
+      },
+      {
+        "block": 2,
+        "chars": 237,
+        "burstiness_cv": 0.406,
+        "comma_per_100": 0.58,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 3.2
+      },
+      {
+        "block": 3,
+        "chars": 223,
+        "burstiness_cv": 0.381,
+        "comma_per_100": 1.23,
+        "end_ent": 1.0,
+        "calques": 1,
+        "risk_pct": 8.6
+      }
+    ],
+    "max_block_risk_pct": 8.6
+  },
+  "r3_test_c_coverletter_concrete": {
+    "chars_total": 622,
+    "chars_no_space": 466,
+    "sentences": 8,
+    "mean_sent_chars": 58.2,
+    "std_sent_chars": 15.5,
+    "burstiness_cv": 0.266,
+    "short_sents_le25": 0,
+    "long_sents_ge55": 6,
+    "comma_per_100_chars": 1.07,
+    "comma_calques": 0,
+    "ending_entropy_norm": -0.0,
+    "ending_3syl_entropy_norm": -0.0,
+    "max_ending_run": 8,
+    "ttr": 0.923,
+    "guiraud_r": 11.49,
+    "trigram_repetition": 0.042,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [],
+    "ai_risk_proxy_pct": 36.8,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 200,
+        "burstiness_cv": 0.246,
+        "comma_per_100": 0.67,
+        "end_ent": -0.0,
+        "calques": 0,
+        "risk_pct": 30.1
+      },
+      {
+        "block": 2,
+        "chars": 232,
+        "burstiness_cv": 0.286,
+        "comma_per_100": 1.14,
+        "end_ent": -0.0,
+        "calques": 0,
+        "risk_pct": 31.2
+      },
+      {
+        "block": 3,
+        "chars": 186,
+        "burstiness_cv": 0.263,
+        "comma_per_100": 1.43,
+        "end_ent": -0.0,
+        "calques": 0,
+        "risk_pct": 29.2
+      }
+    ],
+    "max_block_risk_pct": 31.2
+  },
+  "r3_test_d_control_raw_human": {
+    "chars_total": 297,
+    "chars_no_space": 217,
+    "sentences": 6,
+    "mean_sent_chars": 36.2,
+    "std_sent_chars": 14.9,
+    "burstiness_cv": 0.411,
+    "short_sents_le25": 1,
+    "long_sents_ge55": 1,
+    "comma_per_100_chars": 0.46,
+    "comma_calques": 0,
+    "ending_entropy_norm": 1.0,
+    "ending_3syl_entropy_norm": 1.0,
+    "max_ending_run": 1,
+    "ttr": 0.951,
+    "guiraud_r": 8.56,
+    "trigram_repetition": 0.0,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [
+      "던데",
+      "더라",
+      "길래",
+      "괜히"
+    ],
+    "ai_risk_proxy_pct": 0.0,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 297,
+        "burstiness_cv": 0.411,
+        "comma_per_100": 0.46,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      }
+    ],
+    "max_block_risk_pct": 0.0
+  }
+}

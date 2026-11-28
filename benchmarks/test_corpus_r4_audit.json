@@ -1,0 +1,183 @@
+{
+  "r4_a_camus_surgical": {
+    "chars_total": 790,
+    "chars_no_space": 575,
+    "sentences": 21,
+    "mean_sent_chars": 27.4,
+    "std_sent_chars": 17.4,
+    "burstiness_cv": 0.636,
+    "short_sents_le25": 11,
+    "long_sents_ge55": 2,
+    "comma_per_100_chars": 0.52,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.957,
+    "ending_3syl_entropy_norm": 0.978,
+    "max_ending_run": 1,
+    "ttr": 0.939,
+    "guiraud_r": 13.7,
+    "trigram_repetition": 0.017,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [
+      "더라",
+      "어쩐지",
+      "막상",
+      "정작"
+    ],
+    "ai_risk_proxy_pct": 0.0,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 43,
+        "burstiness_cv": 0.157,
+        "comma_per_100": 0.0,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 20.9
+      },
+      {
+        "block": 2,
+        "chars": 202,
+        "burstiness_cv": 0.608,
+        "comma_per_100": 0.68,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      },
+      {
+        "block": 3,
+        "chars": 235,
+        "burstiness_cv": 0.385,
+        "comma_per_100": 0.59,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 2.7
+      },
+      {
+        "block": 4,
+        "chars": 304,
+        "burstiness_cv": 0.716,
+        "comma_per_100": 0.44,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      }
+    ],
+    "max_block_risk_pct": 20.9
+  },
+  "r4_b_essay_surgical": {
+    "chars_total": 649,
+    "chars_no_space": 471,
+    "sentences": 19,
+    "mean_sent_chars": 24.8,
+    "std_sent_chars": 11.5,
+    "burstiness_cv": 0.463,
+    "short_sents_le25": 12,
+    "long_sents_ge55": 0,
+    "comma_per_100_chars": 0.42,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.926,
+    "ending_3syl_entropy_norm": 1.0,
+    "max_ending_run": 1,
+    "ttr": 0.949,
+    "guiraud_r": 12.63,
+    "trigram_repetition": 0.0,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [
+      "대로",
+      "더라",
+      "더라도",
+      "정작"
+    ],
+    "ai_risk_proxy_pct": 0.0,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 242,
+        "burstiness_cv": 0.436,
+        "comma_per_100": 0.0,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      },
+      {
+        "block": 2,
+        "chars": 211,
+        "burstiness_cv": 0.54,
+        "comma_per_100": 0.0,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.0
+      },
+      {
+        "block": 3,
+        "chars": 192,
+        "burstiness_cv": 0.475,
+        "comma_per_100": 1.48,
+        "end_ent": 1.0,
+        "calques": 0,
+        "risk_pct": 0.1
+      }
+    ],
+    "max_block_risk_pct": 0.1
+  },
+  "r4_c_coverletter_surgical": {
+    "chars_total": 574,
+    "chars_no_space": 427,
+    "sentences": 13,
+    "mean_sent_chars": 32.8,
+    "std_sent_chars": 11.3,
+    "burstiness_cv": 0.343,
+    "short_sents_le25": 2,
+    "long_sents_ge55": 0,
+    "comma_per_100_chars": 0.47,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.46,
+    "ending_3syl_entropy_norm": 0.591,
+    "max_ending_run": 3,
+    "ttr": 0.945,
+    "guiraud_r": 11.42,
+    "trigram_repetition": 0.036,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "nuanced_korean_markers": [],
+    "ai_risk_proxy_pct": 21.3,
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 198,
+        "burstiness_cv": 0.422,
+        "comma_per_100": 0.0,
+        "end_ent": 0.59,
+        "calques": 0,
+        "risk_pct": 7.0
+      },
+      {
+        "block": 2,
+        "chars": 199,
+        "burstiness_cv": 0.183,
+        "comma_per_100": 0.67,
+        "end_ent": 0.406,
+        "calques": 0,
+        "risk_pct": 30.5
+      },
+      {
+        "block": 3,
+        "chars": 173,
+        "burstiness_cv": 0.441,
+        "comma_per_100": 0.77,
+        "end_ent": 0.75,
+        "calques": 0,
+        "risk_pct": 1.8
+      }
+    ],
+    "max_block_risk_pct": 30.5
+  }
+}
