@@ -1,0 +1,241 @@
+{
+  "A1_book_report_sonyeon": {
+    "genre": "A1",
+    "chars_total": 765,
+    "chars_no_space": 569,
+    "sentences": 14,
+    "mean_sent_chars": 40.6,
+    "std_sent_chars": 19.5,
+    "burstiness_cv": 0.481,
+    "ultra_short_sents_le12": 0,
+    "ultra_short_ratio": 0.0,
+    "short_sents_13_28": 5,
+    "long_sents_ge55": 4,
+    "comma_per_100_chars": 1.23,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.925,
+    "ending_3syl_entropy_norm": 0.962,
+    "max_ending_run": 1,
+    "ttr": 0.918,
+    "guiraud_r": 12.78,
+    "trigram_repetition": 0.017,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "fake_casual_and_bows": [],
+    "orthography_warnings": 0,
+    "orthography_matches": [],
+    "register_violations": [],
+    "leaked_props_count": 0,
+    "leaked_props": [],
+    "nuanced_korean_markers": [
+      "조차",
+      "는데도",
+      "셈이다",
+      "정작",
+      "더라"
+    ],
+    "risk_breakdown": {
+      "low_cv_penalty": 0.0,
+      "high_cv_penalty": 0.0,
+      "staccato_fragment_penalty": 0.0,
+      "comma_penalty": 2.6,
+      "ending_monotony_penalty": 0.0,
+      "banned_transitions_penalty": 0.0,
+      "translationese_penalty": 0.0,
+      "genitive_triad_penalty": 0.0,
+      "fake_casual_bow_penalty": 0.0,
+      "paragraph_symmetry_penalty": 0.0,
+      "orthography_penalty": 0.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -4.0,
+      "contrast_credit": -3.0
+    },
+    "ai_risk_proxy_pct": 0.0,
+    "paragraph_count": 4,
+    "paragraph_cv": 0.342,
+    "hot_sentences": [],
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 211,
+        "burstiness_cv": 0.437,
+        "ultra_short_le12": 0,
+        "comma_per_100": 1.26,
+        "end_ent": 1.0,
+        "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 0.0
+      },
+      {
+        "block": 2,
+        "chars": 269,
+        "burstiness_cv": 0.531,
+        "ultra_short_le12": 0,
+        "comma_per_100": 1.49,
+        "end_ent": 0.75,
+        "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 0.9
+      },
+      {
+        "block": 3,
+        "chars": 158,
+        "burstiness_cv": 0.566,
+        "ultra_short_le12": 0,
+        "comma_per_100": 0.85,
+        "end_ent": 1.0,
+        "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 0.0
+      },
+      {
+        "block": 4,
+        "chars": 121,
+        "burstiness_cv": 0.333,
+        "ultra_short_le12": 0,
+        "comma_per_100": 1.1,
+        "end_ent": 1.0,
+        "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 3.2
+      }
+    ],
+    "max_block_risk_pct": 3.2
+  },
+  "B2_email_delay": {
+    "genre": "B2",
+    "chars_total": 423,
+    "chars_no_space": 317,
+    "sentences": 10,
+    "mean_sent_chars": 31.7,
+    "std_sent_chars": 11.7,
+    "burstiness_cv": 0.37,
+    "ultra_short_sents_le12": 0,
+    "ultra_short_ratio": 0.0,
+    "short_sents_13_28": 4,
+    "long_sents_ge55": 0,
+    "comma_per_100_chars": 0.32,
+    "comma_calques": 0,
+    "ending_entropy_norm": 0.348,
+    "ending_3syl_entropy_norm": 0.639,
+    "max_ending_run": 3,
+    "ttr": 0.913,
+    "guiraud_r": 9.32,
+    "trigram_repetition": 0.057,
+    "banned_transitions": [],
+    "translationese_count": 0,
+    "translationese_samples": [],
+    "heavy_genitive_sents": 0,
+    "fake_casual_and_bows": [],
+    "orthography_warnings": 0,
+    "orthography_matches": [],
+    "register_violations": [],
+    "leaked_props_count": 0,
+    "leaked_props": [],
+    "nuanced_korean_markers": [
+      "대로"
+    ],
+    "risk_breakdown": {
+      "low_cv_penalty": 0.0,
+      "high_cv_penalty": 0.0,
+      "staccato_fragment_penalty": 0.0,
+      "comma_penalty": 0.0,
+      "ending_monotony_penalty": 15.0,
+      "banned_transitions_penalty": 0.0,
+      "translationese_penalty": 0.0,
+      "genitive_triad_penalty": 0.0,
+      "fake_casual_bow_penalty": 0.0,
+      "paragraph_symmetry_penalty": 0.0,
+      "orthography_penalty": 0.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -1.5,
+      "contrast_credit": -0.0
+    },
+    "ai_risk_proxy_pct": 13.5,
+    "paragraph_count": 4,
+    "paragraph_cv": 0.527,
+    "hot_sentences": [
+      {
+        "sentence_index": 2,
+        "score": 8.0,
+        "reasons": [
+          "ending_run:니다"
+        ],
+        "text": "플랫폼개발팀 박준호입니다."
+      },
+      {
+        "sentence_index": 3,
+        "score": 8.0,
+        "reasons": [
+          "ending_run:니다"
+        ],
+        "text": "서버 연동 테스트 환경 전달이 이틀 지연되어 수요일 오전 11시로 조정되었습니다."
+      },
+      {
+        "sentence_index": 4,
+        "score": 8.0,
+        "reasons": [
+          "ending_run:니다"
+        ],
+        "text": "지난주 반입 장비의 방화벽 정책 승인이 월요일 오후에야 끝날 예정이라 테스트 계정 발급도 함께 밀렸습니다."
+      }
+    ],
+    "gpt_killer_block_audit": [
+      {
+        "block": 1,
+        "chars": 30,
+        "burstiness_cv": 0.0,
+        "ultra_short_le12": 0,
+        "comma_per_100": 3.85,
+        "end_ent": 1.0,
+        "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 10.0
+      },
+      {
+        "block": 2,
+        "chars": 150,
+        "burstiness_cv": 0.16,
+        "ultra_short_le12": 0,
+        "comma_per_100": 0.0,
+        "end_ent": 0.579,
+        "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 16.7
+      },
+      {
+        "block": 3,
+        "chars": 151,
+        "burstiness_cv": 0.24,
+        "ultra_short_le12": 0,
+        "comma_per_100": 0.0,
+        "end_ent": 0.579,
+        "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 8.2
+      },
+      {
+        "block": 4,
+        "chars": 86,
+        "burstiness_cv": 0.3,
+        "ultra_short_le12": 0,
+        "comma_per_100": 0.0,
+        "end_ent": 0.0,
+        "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 0.0
+      }
+    ],
+    "max_block_risk_pct": 16.7
+  }
+}

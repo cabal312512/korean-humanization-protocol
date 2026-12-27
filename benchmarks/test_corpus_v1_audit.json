@@ -1,15 +1,18 @@
 {
   "baseline_book_report_camus": {
+    "genre": "A1",
     "chars_total": 749,
     "chars_no_space": 566,
     "sentences": 11,
     "mean_sent_chars": 51.5,
     "std_sent_chars": 10.6,
     "burstiness_cv": 0.206,
-    "short_sents_le25": 0,
+    "ultra_short_sents_le12": 0,
+    "ultra_short_ratio": 0.0,
+    "short_sents_13_28": 0,
     "long_sents_ge55": 5,
     "comma_per_100_chars": 1.06,
-    "comma_calques": 3,
+    "comma_calques": 4,
     "ending_entropy_norm": 0.737,
     "ending_3syl_entropy_norm": 0.79,
     "max_ending_run": 2,
@@ -21,59 +24,133 @@
       "또한",
       "그러나"
     ],
-    "translationese_count": 10,
+    "translationese_count": 11,
     "translationese_samples": [
+      "에 대해",
       "를 통해",
       "을 통해",
-      "이러한 ",
+      "이러한",
       "이를 통해",
       "시사하는 바",
       "깊은 인상",
-      "면밀히",
-      "라고 할 수 있"
+      "면밀히"
     ],
     "heavy_genitive_sents": 4,
+    "fake_casual_and_bows": [
+      "antithesis:단순히~아니라:단순히 감정이 결여된 인물이 아니라",
+      "boilerplate:소설/작품/작가의 『...』은/는:소설 『이방인』은"
+    ],
+    "orthography_warnings": 0,
+    "orthography_matches": [],
+    "register_violations": [],
+    "leaked_props_count": 0,
+    "leaked_props": [],
     "nuanced_korean_markers": [],
-    "ai_risk_proxy_pct": 63.5,
+    "risk_breakdown": {
+      "low_cv_penalty": 12.6,
+      "high_cv_penalty": 0.0,
+      "staccato_fragment_penalty": 0.0,
+      "comma_penalty": 6.6,
+      "ending_monotony_penalty": 1.1,
+      "banned_transitions_penalty": 12.0,
+      "translationese_penalty": 20.0,
+      "genitive_triad_penalty": 6.0,
+      "fake_casual_bow_penalty": 12.0,
+      "paragraph_symmetry_penalty": 0.0,
+      "orthography_penalty": 0.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -0.0,
+      "contrast_credit": -0.0
+    },
+    "ai_risk_proxy_pct": 70.3,
+    "paragraph_count": 3,
+    "paragraph_cv": 0.172,
+    "hot_sentences": [
+      {
+        "sentence_index": 4,
+        "score": 77.0,
+        "reasons": [
+          "banned_transition:그러나",
+          "hanja_inflation:면밀히(면밀히)",
+          "comma_calque:그러나,",
+          "comma_dense:2",
+          "antithesis:단순히~아니라"
+        ],
+        "text": "그러나, 작품을 면밀히 살펴보면 그가 단순히 감정이 결여된 인물이 아니라, 자신의 감정에 솔직하고 위선을 거부하는 인물이라는 점을 깨달을 수 있다."
+      },
+      {
+        "sentence_index": 11,
+        "score": 56.0,
+        "reasons": [
+          "translationese:에 대해(에 대해)",
+          "hanja_cliche:시사하는 바(시사하는 바)",
+          "modal_calque:라고 할 수 있(라고 할 수 있)",
+          "modal_calque:할 수 있(할 수 있다)"
+        ],
+        "text": "현대 사회를 살아가는 우리 모두에게 『이방인』은 삶의 진정한 의미와 주체적 태도에 대해 깊이 고민하게 만드는 시사하는 바가 큰 작품이라고 할 수 있다."
+      },
+      {
+        "sentence_index": 8,
+        "score": 47.0,
+        "reasons": [
+          "banned_transition:또한",
+          "comma_calque:또한,",
+          "heavy_genitive:2"
+        ],
+        "text": "또한, 사형 선고를 받은 이후 뫼르소가 죽음을 직면하며 삶의 유한함을 받아들이는 모습은 부조리한 세계 속에서도 진정한 자유를 찾는 인간의 자세를 보여준다."
+      }
+    ],
     "gpt_killer_block_audit": [
       {
         "block": 1,
         "chars": 246,
         "burstiness_cv": 0.268,
+        "ultra_short_le12": 0,
         "comma_per_100": 1.59,
         "end_ent": 0.75,
         "calques": 3,
-        "risk_pct": 37.4
+        "fake_bows": 2,
+        "ortho": 0,
+        "risk_pct": 43.2
       },
       {
         "block": 2,
         "chars": 292,
         "burstiness_cv": 0.144,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.9,
         "end_ent": 1.0,
         "calques": 3,
-        "risk_pct": 44.0
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 42.8
       },
       {
         "block": 3,
         "chars": 207,
         "burstiness_cv": 0.246,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.64,
         "end_ent": 1.0,
-        "calques": 4,
-        "risk_pct": 36.1
+        "calques": 5,
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 33.7
       }
     ],
-    "max_block_risk_pct": 44.0
+    "max_block_risk_pct": 43.2
   },
   "humanized_book_report_camus_v1": {
+    "genre": "A1",
     "chars_total": 826,
     "chars_no_space": 616,
     "sentences": 14,
     "mean_sent_chars": 44,
     "std_sent_chars": 19.3,
     "burstiness_cv": 0.438,
-    "short_sents_le25": 2,
+    "ultra_short_sents_le12": 0,
+    "ultra_short_ratio": 0.0,
+    "short_sents_13_28": 3,
     "long_sents_ge55": 3,
     "comma_per_100_chars": 0.32,
     "comma_calques": 0,
@@ -89,6 +166,17 @@
     "translationese_count": 0,
     "translationese_samples": [],
     "heavy_genitive_sents": 0,
+    "fake_casual_and_bows": [
+      "fake_casual:initial_솔직히:솔직히",
+      "fake_casual:~랄까:느낌이랄까",
+      "antithesis:원하는 건~아니라:원하는 건 진실이 아니라",
+      "literary_bow:여운이 남/가시지:여운이 책장을 덮고 나서도 한동안 가시지"
+    ],
+    "orthography_warnings": 0,
+    "orthography_matches": [],
+    "register_violations": [],
+    "leaked_props_count": 0,
+    "leaked_props": [],
     "nuanced_korean_markers": [
       "대로",
       "셈이다",
@@ -96,46 +184,102 @@
       "유독",
       "막상"
     ],
-    "ai_risk_proxy_pct": 0.0,
+    "risk_breakdown": {
+      "low_cv_penalty": 0.0,
+      "high_cv_penalty": 0.0,
+      "staccato_fragment_penalty": 0.0,
+      "comma_penalty": 0.0,
+      "ending_monotony_penalty": 0.0,
+      "banned_transitions_penalty": 4.0,
+      "translationese_penalty": 0.0,
+      "genitive_triad_penalty": 0.0,
+      "fake_casual_bow_penalty": 24.0,
+      "paragraph_symmetry_penalty": 2.8,
+      "orthography_penalty": 0.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -0.0,
+      "contrast_credit": -0.0
+    },
+    "ai_risk_proxy_pct": 30.8,
+    "paragraph_count": 3,
+    "paragraph_cv": 0.105,
+    "hot_sentences": [
+      {
+        "sentence_index": 3,
+        "score": 20.0,
+        "reasons": [
+          "banned_transition:게다가"
+        ],
+        "text": "게다가 다음 날 바로 해수욕장에 가서 마리랑 영화를 보고 웃고 떠드는 대목에서는 이게 사이코패스 이야기인가 싶었을 정도다."
+      },
+      {
+        "sentence_index": 1,
+        "score": 18.0,
+        "reasons": [
+          "fake_casual:initial_솔직히"
+        ],
+        "text": "솔직히 처음 몇 장을 넘길 때는 뫼르소가 영 정이 안 갔다."
+      },
+      {
+        "sentence_index": 10,
+        "score": 18.0,
+        "reasons": [
+          "antithesis:원하는 건~아니라"
+        ],
+        "text": "사람들이 원하는 건 진실이 아니라 자기들이 납득할 만한 '그럴듯한 슬픔의 연기'였던 셈이다."
+      }
+    ],
     "gpt_killer_block_audit": [
       {
         "block": 1,
         "chars": 243,
         "burstiness_cv": 0.441,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.0,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 4.7
+        "fake_bows": 1,
+        "ortho": 0,
+        "risk_pct": 10.0
       },
       {
         "block": 2,
         "chars": 303,
         "burstiness_cv": 0.489,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.44,
         "end_ent": 0.828,
         "calques": 0,
-        "risk_pct": 0.0
+        "fake_bows": 1,
+        "ortho": 0,
+        "risk_pct": 6.0
       },
       {
         "block": 3,
         "chars": 276,
         "burstiness_cv": 0.404,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.48,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 0.0
+        "fake_bows": 2,
+        "ortho": 0,
+        "risk_pct": 12.0
       }
     ],
-    "max_block_risk_pct": 4.7
+    "max_block_risk_pct": 12.0
   },
   "baseline_essay_ai_edu": {
+    "genre": "A1",
     "chars_total": 629,
     "chars_no_space": 475,
     "sentences": 9,
     "mean_sent_chars": 52.8,
     "std_sent_chars": 10.8,
     "burstiness_cv": 0.204,
-    "short_sents_le25": 0,
+    "ultra_short_sents_le12": 0,
+    "ultra_short_ratio": 0.0,
+    "short_sents_13_28": 0,
     "long_sents_ge55": 4,
     "comma_per_100_chars": 1.68,
     "comma_calques": 3,
@@ -153,54 +297,127 @@
     "translationese_count": 6,
     "translationese_samples": [
       "를 통해",
-      "이러한 ",
+      "이러한",
       "부각되",
       "기여하",
       "라고 할 수 있",
       "할 수 있다"
     ],
     "heavy_genitive_sents": 2,
+    "fake_casual_and_bows": [
+      "boilerplate:최근 ~ 급속한/대두:최근 생성형 인공지능의 급속한 발전"
+    ],
+    "orthography_warnings": 0,
+    "orthography_matches": [],
+    "register_violations": [],
+    "leaked_props_count": 0,
+    "leaked_props": [],
     "nuanced_korean_markers": [],
-    "ai_risk_proxy_pct": 78.0,
+    "risk_breakdown": {
+      "low_cv_penalty": 12.8,
+      "high_cv_penalty": 0.0,
+      "staccato_fragment_penalty": 0.0,
+      "comma_penalty": 10.3,
+      "ending_monotony_penalty": 10.4,
+      "banned_transitions_penalty": 12.0,
+      "translationese_penalty": 18.0,
+      "genitive_triad_penalty": 10.0,
+      "fake_casual_bow_penalty": 6.0,
+      "paragraph_symmetry_penalty": 0.0,
+      "orthography_penalty": 0.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -0.0,
+      "contrast_credit": -0.0
+    },
+    "ai_risk_proxy_pct": 79.5,
+    "paragraph_count": 3,
+    "paragraph_cv": 0.219,
+    "hot_sentences": [
+      {
+        "sentence_index": 8,
+        "score": 75.0,
+        "reasons": [
+          "banned_transition:결론적으로",
+          "modal_calque:라고 할 수 있(라고 할 수 있)",
+          "modal_calque:할 수 있(할 수 있다)",
+          "comma_calque:결론적으로,",
+          "heavy_genitive:2"
+        ],
+        "text": "결론적으로, 대학 과제에서의 AI 활용은 피할 수 없는 시대의 흐름이며 이를 어떻게 교육적으로 수용하느냐가 핵심 과제라고 할 수 있다."
+      },
+      {
+        "sentence_index": 3,
+        "score": 69.0,
+        "reasons": [
+          "banned_transition:그러나",
+          "demonstrative:이러한(이러한)",
+          "comma_calque:그러나,",
+          "heavy_genitive:2",
+          "ending_run:있다"
+        ],
+        "text": "그러나, 이러한 기술의 무분별한 사용은 학생들의 비판적 사고력과 글쓰기 능력을 저하시킬 수 있다는 심각한 우려를 낳고 있다."
+      },
+      {
+        "sentence_index": 7,
+        "score": 35.0,
+        "reasons": [
+          "banned_transition:따라서",
+          "comma_calque:따라서,"
+        ],
+        "text": "따라서, 대학 당국은 단순히 AI 사용을 전면 금지하기보다는 올바른 활용 가이드라인을 수립하고 평가 방식을 혁신하는 방안을 강구해야 한다."
+      }
+    ],
     "gpt_killer_block_audit": [
       {
         "block": 1,
         "chars": 196,
         "burstiness_cv": 0.222,
+        "ultra_short_le12": 0,
         "comma_per_100": 1.35,
-        "end_ent": -0.0,
+        "end_ent": 0.0,
         "calques": 2,
-        "risk_pct": 50.6
+        "fake_bows": 1,
+        "ortho": 0,
+        "risk_pct": 36.0
       },
       {
         "block": 2,
         "chars": 257,
         "burstiness_cv": 0.155,
+        "ultra_short_le12": 0,
         "comma_per_100": 2.03,
         "end_ent": 0.75,
         "calques": 1,
-        "risk_pct": 43.2
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 38.8
       },
       {
         "block": 3,
         "chars": 172,
         "burstiness_cv": 0.174,
+        "ultra_short_le12": 0,
         "comma_per_100": 1.54,
         "end_ent": 1.0,
         "calques": 3,
-        "risk_pct": 42.6
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 22.9
       }
     ],
-    "max_block_risk_pct": 50.6
+    "max_block_risk_pct": 38.8
   },
   "humanized_essay_ai_edu_v1": {
+    "genre": "A1",
     "chars_total": 620,
     "chars_no_space": 452,
     "sentences": 10,
     "mean_sent_chars": 45.2,
     "std_sent_chars": 19.2,
     "burstiness_cv": 0.424,
-    "short_sents_le25": 2,
+    "ultra_short_sents_le12": 0,
+    "ultra_short_ratio": 0.0,
+    "short_sents_13_28": 3,
     "long_sents_ge55": 4,
     "comma_per_100_chars": 0.66,
     "comma_calques": 0,
@@ -214,41 +431,86 @@
     "translationese_count": 0,
     "translationese_samples": [],
     "heavy_genitive_sents": 0,
+    "fake_casual_and_bows": [
+      "antithesis:금지령이 아니라:금지령이 아니라"
+    ],
+    "orthography_warnings": 0,
+    "orthography_matches": [],
+    "register_violations": [],
+    "leaked_props_count": 0,
+    "leaked_props": [],
     "nuanced_korean_markers": [
       "밖에",
       "대로",
       "정작"
     ],
-    "ai_risk_proxy_pct": 0.0,
+    "risk_breakdown": {
+      "low_cv_penalty": 0.0,
+      "high_cv_penalty": 0.0,
+      "staccato_fragment_penalty": 0.0,
+      "comma_penalty": 0.0,
+      "ending_monotony_penalty": 0.0,
+      "banned_transitions_penalty": 0.0,
+      "translationese_penalty": 0.0,
+      "genitive_triad_penalty": 0.0,
+      "fake_casual_bow_penalty": 6.0,
+      "paragraph_symmetry_penalty": 1.9,
+      "orthography_penalty": 0.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -0.0,
+      "contrast_credit": -0.0
+    },
+    "ai_risk_proxy_pct": 7.9,
+    "paragraph_count": 3,
+    "paragraph_cv": 0.123,
+    "hot_sentences": [
+      {
+        "sentence_index": 8,
+        "score": 18.0,
+        "reasons": [
+          "antithesis:금지령이 아니라"
+        ],
+        "text": "결국 답은 금지령이 아니라 평가 방식을 바꾸는 데 있다고 본다."
+      }
+    ],
     "gpt_killer_block_audit": [
       {
         "block": 1,
         "chars": 190,
         "burstiness_cv": 0.164,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.71,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 20.5
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 16.4
       },
       {
         "block": 2,
         "chars": 236,
         "burstiness_cv": 0.601,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.58,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 0.0
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 0.1
       },
       {
         "block": 3,
         "chars": 190,
         "burstiness_cv": 0.514,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.71,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 0.0
+        "fake_bows": 1,
+        "ortho": 0,
+        "risk_pct": 6.0
       }
     ],
-    "max_block_risk_pct": 20.5
+    "max_block_risk_pct": 16.4
   }
 }

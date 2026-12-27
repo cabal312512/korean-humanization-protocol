@@ -1,12 +1,15 @@
 {
   "r4_a_camus_surgical": {
+    "genre": "A1",
     "chars_total": 790,
     "chars_no_space": 575,
     "sentences": 21,
     "mean_sent_chars": 27.4,
     "std_sent_chars": 17.4,
     "burstiness_cv": 0.636,
-    "short_sents_le25": 11,
+    "ultra_short_sents_le12": 5,
+    "ultra_short_ratio": 0.238,
+    "short_sents_13_28": 8,
     "long_sents_ge55": 2,
     "comma_per_100_chars": 0.52,
     "comma_calques": 0,
@@ -20,61 +23,132 @@
     "translationese_count": 0,
     "translationese_samples": [],
     "heavy_genitive_sents": 0,
-    "nuanced_korean_markers": [
-      "더라",
-      "어쩐지",
-      "막상",
-      "정작"
+    "fake_casual_and_bows": [],
+    "orthography_warnings": 1,
+    "orthography_matches": [
+      "대필해주고"
     ],
-    "ai_risk_proxy_pct": 0.0,
+    "register_violations": [],
+    "leaked_props_count": 3,
+    "leaked_props": [
+      "2호선",
+      "살라마노",
+      "마렝고"
+    ],
+    "nuanced_korean_markers": [
+      "막상",
+      "정작",
+      "더라",
+      "어쩐지"
+    ],
+    "risk_breakdown": {
+      "low_cv_penalty": 0.0,
+      "high_cv_penalty": 2.6,
+      "staccato_fragment_penalty": 15.0,
+      "comma_penalty": 0.0,
+      "ending_monotony_penalty": 0.0,
+      "banned_transitions_penalty": 0.0,
+      "translationese_penalty": 0.0,
+      "genitive_triad_penalty": 0.0,
+      "fake_casual_bow_penalty": 0.0,
+      "paragraph_symmetry_penalty": 0.0,
+      "orthography_penalty": 4.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -0.0,
+      "contrast_credit": -0.0
+    },
+    "ai_risk_proxy_pct": 21.6,
+    "paragraph_count": 4,
+    "paragraph_cv": 0.561,
+    "hot_sentences": [
+      {
+        "sentence_index": 1,
+        "score": 14.0,
+        "reasons": [
+          "staccato_fragment:10ch"
+        ],
+        "text": "책 덮고 한참 멍해졌다."
+      },
+      {
+        "sentence_index": 2,
+        "score": 14.0,
+        "reasons": [
+          "staccato_fragment:10ch"
+        ],
+        "text": "뫼르소 때문이 아니다."
+      },
+      {
+        "sentence_index": 8,
+        "score": 14.0,
+        "reasons": [
+          "staccato_fragment:6ch"
+        ],
+        "text": "이상하게도."
+      }
+    ],
     "gpt_killer_block_audit": [
       {
         "block": 1,
         "chars": 43,
         "burstiness_cv": 0.157,
+        "ultra_short_le12": 2,
         "comma_per_100": 0.0,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 20.9
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 31.9
       },
       {
         "block": 2,
         "chars": 202,
         "burstiness_cv": 0.608,
+        "ultra_short_le12": 1,
         "comma_per_100": 0.68,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 0.0
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 5.4
       },
       {
         "block": 3,
         "chars": 235,
         "burstiness_cv": 0.385,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.59,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 2.7
+        "fake_bows": 0,
+        "ortho": 1,
+        "risk_pct": 2.5
       },
       {
         "block": 4,
         "chars": 304,
         "burstiness_cv": 0.716,
+        "ultra_short_le12": 2,
         "comma_per_100": 0.44,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 0.0
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 20.1
       }
     ],
-    "max_block_risk_pct": 20.9
+    "max_block_risk_pct": 31.9
   },
   "r4_b_essay_surgical": {
+    "genre": "A1",
     "chars_total": 649,
     "chars_no_space": 471,
     "sentences": 19,
     "mean_sent_chars": 24.8,
     "std_sent_chars": 11.5,
     "burstiness_cv": 0.463,
-    "short_sents_le25": 12,
+    "ultra_short_sents_le12": 3,
+    "ultra_short_ratio": 0.158,
+    "short_sents_13_28": 9,
     "long_sents_ge55": 0,
     "comma_per_100_chars": 0.42,
     "comma_calques": 0,
@@ -88,52 +162,118 @@
     "translationese_count": 0,
     "translationese_samples": [],
     "heavy_genitive_sents": 0,
+    "fake_casual_and_bows": [],
+    "orthography_warnings": 0,
+    "orthography_matches": [],
+    "register_violations": [],
+    "leaked_props_count": 3,
+    "leaked_props": [
+      "한국마케팅학회지",
+      "pp. 44-59",
+      "진땀 뺐"
+    ],
     "nuanced_korean_markers": [
       "대로",
-      "더라",
       "더라도",
-      "정작"
+      "정작",
+      "더라"
     ],
-    "ai_risk_proxy_pct": 0.0,
+    "risk_breakdown": {
+      "low_cv_penalty": 0.0,
+      "high_cv_penalty": 0.0,
+      "staccato_fragment_penalty": 8.2,
+      "comma_penalty": 0.0,
+      "ending_monotony_penalty": 0.0,
+      "banned_transitions_penalty": 0.0,
+      "translationese_penalty": 0.0,
+      "genitive_triad_penalty": 0.0,
+      "fake_casual_bow_penalty": 0.0,
+      "paragraph_symmetry_penalty": 0.3,
+      "orthography_penalty": 0.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -0.0,
+      "contrast_credit": -0.0
+    },
+    "ai_risk_proxy_pct": 8.5,
+    "paragraph_count": 3,
+    "paragraph_cv": 0.154,
+    "hot_sentences": [
+      {
+        "sentence_index": 9,
+        "score": 14.0,
+        "reasons": [
+          "staccato_fragment:8ch"
+        ],
+        "text": "막는다고 안 쓰나."
+      },
+      {
+        "sentence_index": 10,
+        "score": 14.0,
+        "reasons": [
+          "staccato_fragment:10ch"
+        ],
+        "text": "다들 몰래 켜서 돌린다."
+      },
+      {
+        "sentence_index": 13,
+        "score": 14.0,
+        "reasons": [
+          "staccato_fragment:12ch"
+        ],
+        "text": "정작 껄끄러운 건 따로 있다."
+      }
+    ],
     "gpt_killer_block_audit": [
       {
         "block": 1,
         "chars": 242,
         "burstiness_cv": 0.436,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.0,
         "end_ent": 1.0,
         "calques": 0,
+        "fake_bows": 0,
+        "ortho": 0,
         "risk_pct": 0.0
       },
       {
         "block": 2,
         "chars": 211,
         "burstiness_cv": 0.54,
+        "ultra_short_le12": 3,
         "comma_per_100": 0.0,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 0.0
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 15.0
       },
       {
         "block": 3,
         "chars": 192,
         "burstiness_cv": 0.475,
+        "ultra_short_le12": 0,
         "comma_per_100": 1.48,
         "end_ent": 1.0,
         "calques": 0,
-        "risk_pct": 0.1
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 1.1
       }
     ],
-    "max_block_risk_pct": 0.1
+    "max_block_risk_pct": 15.0
   },
   "r4_c_coverletter_surgical": {
+    "genre": "B1",
     "chars_total": 574,
     "chars_no_space": 427,
     "sentences": 13,
     "mean_sent_chars": 32.8,
     "std_sent_chars": 11.3,
     "burstiness_cv": 0.343,
-    "short_sents_le25": 2,
+    "ultra_short_sents_le12": 1,
+    "ultra_short_ratio": 0.077,
+    "short_sents_13_28": 3,
     "long_sents_ge55": 0,
     "comma_per_100_chars": 0.47,
     "comma_calques": 0,
@@ -147,37 +287,100 @@
     "translationese_count": 0,
     "translationese_samples": [],
     "heavy_genitive_sents": 0,
+    "fake_casual_and_bows": [],
+    "orthography_warnings": 0,
+    "orthography_matches": [],
+    "register_violations": [],
+    "leaked_props_count": 3,
+    "leaked_props": [
+      "VLOOKUP",
+      "TRIM 함수",
+      "진땀을 뺐"
+    ],
     "nuanced_korean_markers": [],
-    "ai_risk_proxy_pct": 21.3,
+    "risk_breakdown": {
+      "low_cv_penalty": 0.7,
+      "high_cv_penalty": 0.0,
+      "staccato_fragment_penalty": 0.0,
+      "comma_penalty": 0.0,
+      "ending_monotony_penalty": 12.0,
+      "banned_transitions_penalty": 0.0,
+      "translationese_penalty": 0.0,
+      "genitive_triad_penalty": 0.0,
+      "fake_casual_bow_penalty": 0.0,
+      "paragraph_symmetry_penalty": 4.2,
+      "orthography_penalty": 0.0,
+      "register_contamination_penalty": 0.0,
+      "nuance_credit": -0.0,
+      "contrast_credit": -0.0
+    },
+    "ai_risk_proxy_pct": 16.9,
+    "paragraph_count": 3,
+    "paragraph_cv": 0.076,
+    "hot_sentences": [
+      {
+        "sentence_index": 8,
+        "score": 8.0,
+        "reasons": [
+          "ending_run:니다"
+        ],
+        "text": "월요일 출근하자마자 TRIM 함수 걸고 단위 변환 열을 왼쪽에 따로 빼서 반장님께 검수받았습니다."
+      },
+      {
+        "sentence_index": 9,
+        "score": 8.0,
+        "reasons": [
+          "ending_run:니다"
+        ],
+        "text": "대단한 자동화까진 아니어도 그 주 수요일부터 세 시 반 전에 마감이 끝나기 시작했습니다."
+      },
+      {
+        "sentence_index": 10,
+        "score": 8.0,
+        "reasons": [
+          "ending_run:니다"
+        ],
+        "text": "우천으로 배송 밀린 날엔 거래처 담당자분이 급하게 수량 변경을 요청하셨습니다."
+      }
+    ],
     "gpt_killer_block_audit": [
       {
         "block": 1,
         "chars": 198,
         "burstiness_cv": 0.422,
+        "ultra_short_le12": 1,
         "comma_per_100": 0.0,
         "end_ent": 0.59,
         "calques": 0,
-        "risk_pct": 7.0
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 9.8
       },
       {
         "block": 2,
         "chars": 199,
         "burstiness_cv": 0.183,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.67,
         "end_ent": 0.406,
         "calques": 0,
-        "risk_pct": 30.5
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 24.7
       },
       {
         "block": 3,
         "chars": 173,
         "burstiness_cv": 0.441,
+        "ultra_short_le12": 0,
         "comma_per_100": 0.77,
         "end_ent": 0.75,
         "calques": 0,
-        "risk_pct": 1.8
+        "fake_bows": 0,
+        "ortho": 0,
+        "risk_pct": 0.8
       }
     ],
-    "max_block_risk_pct": 30.5
+    "max_block_risk_pct": 24.7
   }
 }

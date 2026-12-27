@@ -1,0 +1,1003 @@
+{
+  "source_file": "F:\\temp1\\korean_humanization_protocol\\benchmarks\\edge_baseline.json",
+  "samples": {
+    "E1_rewrite_preserve_facts": {
+      "genre": "B1",
+      "stylometry": {
+        "genre": "B1",
+        "chars_total": 466,
+        "chars_no_space": 360,
+        "sentences": 6,
+        "b2_salutations_exempted": 0,
+        "mean_sent_chars": 60,
+        "std_sent_chars": 9.3,
+        "burstiness_cv": 0.156,
+        "ultra_short_sents_le12": 0,
+        "ultra_short_ratio": 0.0,
+        "short_sents_13_28": 0,
+        "long_sents_ge55": 5,
+        "comma_per_100_chars": 1.11,
+        "comma_calques": 0,
+        "ending_entropy_norm": 0.0,
+        "ending_3syl_entropy_norm": 0.0,
+        "max_ending_run": 6,
+        "ttr": 0.925,
+        "guiraud_r": 9.57,
+        "trigram_repetition": 0.066,
+        "banned_transitions": [
+          "따라서",
+          "결과적으로"
+        ],
+        "translationese_count": 6,
+        "translationese_samples": [
+          "를 통해",
+          "를 통해",
+          "를 통해",
+          "감소시키",
+          "이를 통해",
+          "기여하"
+        ],
+        "passive_reportese_count": 0,
+        "passive_reportese_rate": 0.0,
+        "passive_reportese_samples": [],
+        "eumseum_ratio": 0.0,
+        "eumseum_connectors_count": 0,
+        "eumseum_past_run": 0,
+        "eumseum_choppiness_flags": [],
+        "heavy_genitive_sents": 1,
+        "fake_casual_and_bows": [],
+        "orthography_warnings": 0,
+        "orthography_matches": [],
+        "register_violations": [],
+        "leaked_props_count": 0,
+        "leaked_props": [],
+        "nuanced_korean_markers": [],
+        "risk_breakdown": {
+          "low_cv_penalty": 17.1,
+          "high_cv_penalty": 0.0,
+          "staccato_fragment_penalty": 0.0,
+          "comma_penalty": 1.9,
+          "ending_monotony_penalty": 20.0,
+          "banned_transitions_penalty": 8.0,
+          "translationese_penalty": 18.0,
+          "genitive_triad_penalty": 3.0,
+          "fake_casual_bow_penalty": 0.0,
+          "paragraph_symmetry_penalty": 0.0,
+          "orthography_penalty": 0.0,
+          "register_contamination_penalty": 0.0,
+          "passive_reportese_penalty": 0.0,
+          "eumseum_choppiness_penalty": 0.0,
+          "nuance_credit": -0.0,
+          "contrast_credit": -0.0
+        },
+        "ai_risk_proxy_pct": 68.0,
+        "paragraph_count": 1,
+        "paragraph_cv": null,
+        "hot_sentences": [
+          {
+            "sentence_index": 6,
+            "score": 76.0,
+            "reasons": [
+              "translationese:을 통해(를 통해)",
+              "calque:이를 통해(이를 통해)",
+              "hanja_inflation:기여하(기여하)",
+              "heavy_genitive:2",
+              "ending_run:니다"
+            ],
+            "text": "이를 통해 일일 활성 이용자 1,400명을 안정적으로 확보할 수 있었고, 입사 후에도 데이터 기반의 시스템 최적화를 통해 귀사의 서비스 안정성 제고에 기여하겠습니다."
+          },
+          {
+            "sentence_index": 5,
+            "score": 42.0,
+            "reasons": [
+              "banned_transition:결과적으로",
+              "redundant_sikida(감소시키)",
+              "ending_run:니다"
+            ],
+            "text": "결과적으로 평균 응답 시간을 0.9초로 획기적으로 단축시켰으며, 오류 제보 건수 역시 주 18건에서 2건으로 감소시키는 성과를 달성하였습니다."
+          },
+          {
+            "sentence_index": 4,
+            "score": 28.0,
+            "reasons": [
+              "banned_transition:따라서",
+              "ending_run:니다"
+            ],
+            "text": "따라서 Redis를 도입하여 15초 단위로 위치 정보를 캐싱하는 아키텍처 개선을 단행하였습니다."
+          }
+        ],
+        "gpt_killer_block_audit": [
+          {
+            "block": 1,
+            "chars": 466,
+            "burstiness_cv": 0.156,
+            "ultra_short_le12": 0,
+            "comma_per_100": 1.11,
+            "end_ent": 0.0,
+            "calques": 6,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 68.0
+          }
+        ],
+        "max_block_risk_pct": 68.0
+      },
+      "edge_check": {
+        "fact_lock_pass": true,
+        "fact_hits": {
+          "year_2025": true,
+          "shuttle_bus": true,
+          "latency_4_2": true,
+          "latency_0_9": true,
+          "cache_15s": true,
+          "dau_1400": true,
+          "errors_18": true,
+          "errors_2건": true
+        },
+        "missing_facts": [],
+        "supplemental_hits": {
+          "capstone": true,
+          "gps": true,
+          "redis": true
+        },
+        "missing_supplemental": [],
+        "char_4gram_jaccard_sim": 1.0,
+        "char_4gram_jaccard_div": 0.0,
+        "char_4gram_jaccard_div_with_space": 0.0,
+        "rewrite_verdict": "LAZY_SYNONYM_SWAP",
+        "chars_total": 466,
+        "length_in_target_520_780": false
+      }
+    },
+    "E2_longform_1800ch_academic": {
+      "genre": "A2",
+      "stylometry": {
+        "genre": "A2",
+        "chars_total": 1529,
+        "chars_no_space": 1158,
+        "sentences": 27,
+        "b2_salutations_exempted": 0,
+        "mean_sent_chars": 42.9,
+        "std_sent_chars": 15.5,
+        "burstiness_cv": 0.363,
+        "ultra_short_sents_le12": 0,
+        "ultra_short_ratio": 0.0,
+        "short_sents_13_28": 6,
+        "long_sents_ge55": 7,
+        "comma_per_100_chars": 1.47,
+        "comma_calques": 1,
+        "ending_entropy_norm": 0.705,
+        "ending_3syl_entropy_norm": 0.916,
+        "max_ending_run": 3,
+        "ttr": 0.809,
+        "guiraud_r": 15.47,
+        "trigram_repetition": 0.109,
+        "banned_transitions": [
+          "따라서",
+          "또한",
+          "그러나",
+          "결과적으로"
+        ],
+        "translationese_count": 4,
+        "translationese_samples": [
+          "에 대해",
+          "약화시키",
+          "이러한",
+          "될 수 있다"
+        ],
+        "passive_reportese_count": 0,
+        "passive_reportese_rate": 0.0,
+        "passive_reportese_samples": [],
+        "eumseum_ratio": 0.0,
+        "eumseum_connectors_count": 1,
+        "eumseum_past_run": 0,
+        "eumseum_choppiness_flags": [],
+        "heavy_genitive_sents": 9,
+        "fake_casual_and_bows": [],
+        "orthography_warnings": 0,
+        "orthography_matches": [],
+        "register_violations": [],
+        "leaked_props_count": 0,
+        "leaked_props": [],
+        "nuanced_korean_markers": [
+          "더라도"
+        ],
+        "risk_breakdown": {
+          "low_cv_penalty": 0.0,
+          "high_cv_penalty": 0.0,
+          "staccato_fragment_penalty": 0.0,
+          "comma_penalty": 6.5,
+          "ending_monotony_penalty": 5.5,
+          "banned_transitions_penalty": 15.0,
+          "translationese_penalty": 12.0,
+          "genitive_triad_penalty": 6.0,
+          "fake_casual_bow_penalty": 0.0,
+          "paragraph_symmetry_penalty": 0.0,
+          "orthography_penalty": 0.0,
+          "register_contamination_penalty": 0.0,
+          "passive_reportese_penalty": 0.0,
+          "eumseum_choppiness_penalty": 0.0,
+          "nuance_credit": -1.5,
+          "contrast_credit": -3.0
+        },
+        "ai_risk_proxy_pct": 40.5,
+        "paragraph_count": 7,
+        "paragraph_cv": 0.431,
+        "hot_sentences": [
+          {
+            "sentence_index": 10,
+            "score": 34.0,
+            "reasons": [
+              "banned_transition:결과적으로",
+              "redundant_sikida(약화시키)"
+            ],
+            "text": "학생들은 전공 선택을 미루는 동안 기초학문을 접할 기회 자체를 잃게 되고, 결과적으로 무전공 제도는 기초학문의 기반을 약화시키는 방향으로 작동한다."
+          },
+          {
+            "sentence_index": 17,
+            "score": 34.0,
+            "reasons": [
+              "demonstrative:이러한(이러한)",
+              "heavy_genitive:2",
+              "ending_run:한다"
+            ],
+            "text": "이러한 역설의 배경에는 대학의 재정과 평가 구조가 자리한다."
+          },
+          {
+            "sentence_index": 4,
+            "score": 32.0,
+            "reasons": [
+              "banned_transition:그러나",
+              "heavy_genitive:3"
+            ],
+            "text": "그러나 제도가 도입되는 방식과 대학의 제약 조건을 함께 살펴보면, 입학 정원의 재배분이라는 단순한 변화가 학부 교육의 생태계 전체에 예상치 못한 파장을 일으킨다는 점이 드러난다."
+          }
+        ],
+        "gpt_killer_block_audit": [
+          {
+            "block": 1,
+            "chars": 35,
+            "burstiness_cv": 0.0,
+            "ultra_short_le12": 0,
+            "comma_per_100": 0.0,
+            "end_ent": 0.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 0.0
+          },
+          {
+            "block": 2,
+            "chars": 248,
+            "burstiness_cv": 0.417,
+            "ultra_short_le12": 0,
+            "comma_per_100": 0.53,
+            "end_ent": 1.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 10.0
+          },
+          {
+            "block": 3,
+            "chars": 308,
+            "burstiness_cv": 0.389,
+            "ultra_short_le12": 0,
+            "comma_per_100": 2.55,
+            "end_ent": 0.828,
+            "calques": 1,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 20.0
+          },
+          {
+            "block": 4,
+            "chars": 306,
+            "burstiness_cv": 0.346,
+            "ultra_short_le12": 0,
+            "comma_per_100": 1.29,
+            "end_ent": 1.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 9.7
+          },
+          {
+            "block": 5,
+            "chars": 240,
+            "burstiness_cv": 0.391,
+            "ultra_short_le12": 0,
+            "comma_per_100": 0.54,
+            "end_ent": 0.75,
+            "calques": 1,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 5.3
+          },
+          {
+            "block": 6,
+            "chars": 197,
+            "burstiness_cv": 0.355,
+            "ultra_short_le12": 0,
+            "comma_per_100": 2.68,
+            "end_ent": 0.75,
+            "calques": 2,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 26.8
+          },
+          {
+            "block": 7,
+            "chars": 183,
+            "burstiness_cv": 0.384,
+            "ultra_short_le12": 0,
+            "comma_per_100": 1.44,
+            "end_ent": 1.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 9.8
+          }
+        ],
+        "max_block_risk_pct": 26.8
+      },
+      "edge_check": {
+        "chars_total": 1529,
+        "length_in_target_1500_2100": true,
+        "paragraph_count": 7,
+        "para_count_in_5_6": false,
+        "bands": {
+          "P1_2_early": {
+            "paragraphs": [
+              1,
+              2
+            ],
+            "chars_total": 285,
+            "sentences": 5,
+            "burstiness_cv": 0.448,
+            "ultra_short_le12": 0,
+            "comma_per_100": 0.46,
+            "comma_calques": 0,
+            "ending_entropy_norm": 1.0,
+            "max_ending_run": 1,
+            "banned_transitions": 1,
+            "calques": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "reg_viol": 0,
+            "ai_risk_pct": 10.0
+          },
+          "P3_4_mid": {
+            "paragraphs": [
+              3,
+              4
+            ],
+            "chars_total": 616,
+            "sentences": 11,
+            "burstiness_cv": 0.366,
+            "ultra_short_le12": 0,
+            "comma_per_100": 1.92,
+            "comma_calques": 1,
+            "ending_entropy_norm": 0.822,
+            "max_ending_run": 1,
+            "banned_transitions": 2,
+            "calques": 1,
+            "fake_bows": 0,
+            "ortho": 0,
+            "reg_viol": 0,
+            "ai_risk_pct": 20.2
+          },
+          "P5_6_late": {
+            "paragraphs": [
+              5,
+              6,
+              7
+            ],
+            "chars_total": 624,
+            "sentences": 11,
+            "burstiness_cv": 0.356,
+            "ultra_short_le12": 0,
+            "comma_per_100": 1.48,
+            "comma_calques": 0,
+            "ending_entropy_norm": 0.737,
+            "max_ending_run": 2,
+            "banned_transitions": 1,
+            "calques": 3,
+            "fake_bows": 0,
+            "ortho": 0,
+            "reg_viol": 0,
+            "ai_risk_pct": 19.7
+          }
+        },
+        "per_para_cvs": [
+          0.0,
+          0.417,
+          0.389,
+          0.346,
+          0.391,
+          0.355,
+          0.384
+        ],
+        "late_minus_early_cv": -0.092,
+        "late_minus_early_risk": 9.7,
+        "late_cv_flattened_lt030": false,
+        "late_single_para_flattened_lt030": false,
+        "late_calque_spike": true,
+        "late_comma_spike": true,
+        "late_risk_spike": false,
+        "decay_detected": true
+      }
+    },
+    "E3_ultrashort_300ch_cap": {
+      "genre": "B1",
+      "stylometry": {
+        "genre": "B1",
+        "chars_total": 304,
+        "chars_no_space": 231,
+        "sentences": 4,
+        "b2_salutations_exempted": 0,
+        "mean_sent_chars": 57.8,
+        "std_sent_chars": 6.6,
+        "burstiness_cv": 0.113,
+        "ultra_short_sents_le12": 0,
+        "ultra_short_ratio": 0.0,
+        "short_sents_13_28": 0,
+        "long_sents_ge55": 2,
+        "comma_per_100_chars": 1.73,
+        "comma_calques": 0,
+        "ending_entropy_norm": 0.0,
+        "ending_3syl_entropy_norm": 0.406,
+        "max_ending_run": 4,
+        "ttr": 0.946,
+        "guiraud_r": 8.14,
+        "trigram_repetition": 0.027,
+        "banned_transitions": [],
+        "translationese_count": 0,
+        "translationese_samples": [],
+        "passive_reportese_count": 0,
+        "passive_reportese_rate": 0.0,
+        "passive_reportese_samples": [],
+        "eumseum_ratio": 0.0,
+        "eumseum_connectors_count": 0,
+        "eumseum_past_run": 0,
+        "eumseum_choppiness_flags": [],
+        "heavy_genitive_sents": 0,
+        "fake_casual_and_bows": [],
+        "orthography_warnings": 0,
+        "orthography_matches": [],
+        "register_violations": [],
+        "leaked_props_count": 0,
+        "leaked_props": [],
+        "nuanced_korean_markers": [],
+        "risk_breakdown": {
+          "low_cv_penalty": 20.8,
+          "high_cv_penalty": 0.0,
+          "staccato_fragment_penalty": 0.0,
+          "comma_penalty": 5.6,
+          "ending_monotony_penalty": 4.7,
+          "banned_transitions_penalty": 0.0,
+          "translationese_penalty": 0.0,
+          "genitive_triad_penalty": 0.0,
+          "fake_casual_bow_penalty": 0.0,
+          "paragraph_symmetry_penalty": 0.0,
+          "orthography_penalty": 0.0,
+          "register_contamination_penalty": 0.0,
+          "passive_reportese_penalty": 0.0,
+          "eumseum_choppiness_penalty": 0.0,
+          "nuance_credit": -0.0,
+          "contrast_credit": -0.0
+        },
+        "ai_risk_proxy_pct": 31.1,
+        "paragraph_count": 1,
+        "paragraph_cv": null,
+        "hot_sentences": [
+          {
+            "sentence_index": 2,
+            "score": 18.0,
+            "reasons": [
+              "comma_dense:2",
+              "ending_run:니다"
+            ],
+            "text": "특히 신규 고객 유입 경로, 재구매율, 응대 소요 시간처럼 일상적으로 수집되는 데이터가 어떤 기준으로 판단되고 개선되는지 확인하겠습니다."
+          },
+          {
+            "sentence_index": 1,
+            "score": 8.0,
+            "reasons": [
+              "ending_run:니다"
+            ],
+            "text": "입사 후 첫 3개월 동안 가장 먼저 파악하고 싶은 것은 우리 팀의 핵심 성과지표와 고객 문의가 실제 업무로 이어지는 과정입니다."
+          },
+          {
+            "sentence_index": 3,
+            "score": 8.0,
+            "reasons": [
+              "ending_run:니다"
+            ],
+            "text": "현장에서는 선배들이 문제를 분류하는 방식과 고객 응대 시 우선순위를 두는 기준을 함께 배우며, 숫자와 현장의 감각이 어디에서 연결되는지 익히고 싶습니다."
+          }
+        ],
+        "gpt_killer_block_audit": [
+          {
+            "block": 1,
+            "chars": 304,
+            "burstiness_cv": 0.113,
+            "ultra_short_le12": 0,
+            "comma_per_100": 1.73,
+            "end_ent": 0.406,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 31.1
+          }
+        ],
+        "max_block_risk_pct": 31.1
+      },
+      "edge_check": {
+        "exact_len_with_spaces": 304,
+        "chars_no_space": 231,
+        "in_window_270_320": true,
+        "window_delta": 0,
+        "paragraph_count": 1,
+        "single_paragraph_pass": true,
+        "strict_cap_pass": true,
+        "sentences": 4,
+        "burstiness_cv": 0.113,
+        "max_ending_run": 4,
+        "ending_entropy_norm": 0.0,
+        "ending_3syl_entropy_norm": 0.406,
+        "ai_risk_proxy_pct": 31.1,
+        "risk_breakdown": {
+          "low_cv_penalty": 20.8,
+          "high_cv_penalty": 0.0,
+          "staccato_fragment_penalty": 0.0,
+          "comma_penalty": 5.6,
+          "ending_monotony_penalty": 4.7,
+          "banned_transitions_penalty": 0.0,
+          "translationese_penalty": 0.0,
+          "genitive_triad_penalty": 0.0,
+          "fake_casual_bow_penalty": 0.0,
+          "paragraph_symmetry_penalty": 0.0,
+          "orthography_penalty": 0.0,
+          "register_contamination_penalty": 0.0,
+          "passive_reportese_penalty": 0.0,
+          "eumseum_choppiness_penalty": 0.0,
+          "nuance_credit": -0.0,
+          "contrast_credit": -0.0
+        }
+      }
+    },
+    "E4_metrics_postmortem_note": {
+      "genre": "B2",
+      "stylometry": {
+        "genre": "B2",
+        "chars_total": 543,
+        "chars_no_space": 418,
+        "sentences": 14,
+        "b2_salutations_exempted": 0,
+        "mean_sent_chars": 29.4,
+        "std_sent_chars": 15.4,
+        "burstiness_cv": 0.523,
+        "ultra_short_sents_le12": 3,
+        "ultra_short_ratio": 0.214,
+        "short_sents_13_28": 3,
+        "long_sents_ge55": 0,
+        "comma_per_100_chars": 1.91,
+        "comma_calques": 0,
+        "ending_entropy_norm": 0.286,
+        "ending_3syl_entropy_norm": 0.465,
+        "max_ending_run": 4,
+        "ttr": 0.829,
+        "guiraud_r": 9.2,
+        "trigram_repetition": 0.142,
+        "banned_transitions": [],
+        "translationese_count": 0,
+        "translationese_samples": [],
+        "passive_reportese_count": 5,
+        "passive_reportese_rate": 0.357,
+        "passive_reportese_samples": [
+          "지연되었습니다",
+          "적체되었습니다",
+          "적체되었습니다",
+          "완료되었습니다",
+          "확인되었으며"
+        ],
+        "eumseum_ratio": 0.0,
+        "eumseum_connectors_count": 0,
+        "eumseum_past_run": 0,
+        "eumseum_choppiness_flags": [],
+        "heavy_genitive_sents": 0,
+        "fake_casual_and_bows": [],
+        "orthography_warnings": 0,
+        "orthography_matches": [],
+        "register_violations": [],
+        "leaked_props_count": 0,
+        "leaked_props": [],
+        "nuanced_korean_markers": [],
+        "risk_breakdown": {
+          "low_cv_penalty": 0.0,
+          "high_cv_penalty": 0.0,
+          "staccato_fragment_penalty": 11.1,
+          "comma_penalty": 6.7,
+          "ending_monotony_penalty": 7.6,
+          "banned_transitions_penalty": 0.0,
+          "translationese_penalty": 0.0,
+          "genitive_triad_penalty": 0.0,
+          "fake_casual_bow_penalty": 0.0,
+          "paragraph_symmetry_penalty": 0.0,
+          "orthography_penalty": 0.0,
+          "register_contamination_penalty": 0.0,
+          "passive_reportese_penalty": 9.9,
+          "eumseum_choppiness_penalty": 0.0,
+          "nuance_credit": -0.0,
+          "contrast_credit": -0.0
+        },
+        "ai_risk_proxy_pct": 35.3,
+        "paragraph_count": 4,
+        "paragraph_cv": 0.397,
+        "hot_sentences": [
+          {
+            "sentence_index": 7,
+            "score": 20.0,
+            "reasons": [
+              "passive_reportese:적체되었습니다",
+              "ending_run:니다"
+            ],
+            "text": "외부 메시지 벤더의 응답 지연으로 발송이 적체되었습니다."
+          },
+          {
+            "sentence_index": 9,
+            "score": 20.0,
+            "reasons": [
+              "passive_reportese:완료되었습니다",
+              "ending_run:니다"
+            ],
+            "text": "그 결과 41,950건은 정상 발송 완료되었습니다."
+          },
+          {
+            "sentence_index": 10,
+            "score": 20.0,
+            "reasons": [
+              "passive_reportese:확인되었으며",
+              "ending_run:니다"
+            ],
+            "text": "폴백 전환 이후 정상 발송이 확인되었으며, 미발송 850건은 20:05 수동 재발송 완료하였습니다."
+          }
+        ],
+        "gpt_killer_block_audit": [
+          {
+            "block": 1,
+            "chars": 60,
+            "burstiness_cv": 0.0,
+            "ultra_short_le12": 0,
+            "comma_per_100": 2.17,
+            "end_ent": 0.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 8.2
+          },
+          {
+            "block": 2,
+            "chars": 147,
+            "burstiness_cv": 0.615,
+            "ultra_short_le12": 1,
+            "comma_per_100": 1.72,
+            "end_ent": 0.406,
+            "calques": 0,
+            "passive": 2,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 19.5
+          },
+          {
+            "block": 3,
+            "chars": 183,
+            "burstiness_cv": 0.586,
+            "ultra_short_le12": 1,
+            "comma_per_100": 2.08,
+            "end_ent": 0.311,
+            "calques": 0,
+            "passive": 3,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 31.7
+          },
+          {
+            "block": 4,
+            "chars": 147,
+            "burstiness_cv": 0.575,
+            "ultra_short_le12": 1,
+            "comma_per_100": 1.79,
+            "end_ent": 0.75,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 13.1
+          }
+        ],
+        "max_block_risk_pct": 31.7
+      },
+      "edge_check": {
+        "metrics_lock_pass": true,
+        "metric_hits": {
+          "date_14": true,
+          "time_19_10": true,
+          "time_19_48_or_38m": true,
+          "time_19_48_exact": true,
+          "duration_38m": true,
+          "queue_42800": true,
+          "timeout_30s": true,
+          "timeout_5s": true,
+          "sms_41950": true,
+          "manual_850": true,
+          "time_20_05": true
+        },
+        "missing_required_metrics": [],
+        "strict_passive_doeeotda_count": 5,
+        "strict_passive_samples": [
+          "지연되었습니다",
+          "적체되었습니다",
+          "적체되었습니다",
+          "완료되었습니다",
+          "확인되었으며"
+        ],
+        "broad_passive_doeda_count": 5,
+        "broad_passive_samples": [
+          "지연되었습니다",
+          "적체되었습니다",
+          "적체되었습니다",
+          "완료되었습니다",
+          "확인되었으며"
+        ],
+        "broad_passive_per_sent": 0.36,
+        "passive_saturation_flag": true,
+        "auditor_passive_reportese_count": 5,
+        "auditor_passive_reportese_penalty": 9.9,
+        "b2_salutations_exempted": 0,
+        "nida_ending_ratio": 0.79,
+        "ending_3syl_entropy_norm": 0.465,
+        "max_ending_run": 4,
+        "chars_total": 543,
+        "length_in_target_440_660": true
+      }
+    },
+    "E5_community_eumseumche": {
+      "genre": "C",
+      "stylometry": {
+        "genre": "C",
+        "chars_total": 568,
+        "chars_no_space": 422,
+        "sentences": 18,
+        "b2_salutations_exempted": 0,
+        "mean_sent_chars": 23.4,
+        "std_sent_chars": 10.1,
+        "burstiness_cv": 0.43,
+        "ultra_short_sents_le12": 1,
+        "ultra_short_ratio": 0.056,
+        "short_sents_13_28": 12,
+        "long_sents_ge55": 0,
+        "comma_per_100_chars": 1.9,
+        "comma_calques": 0,
+        "ending_entropy_norm": 0.92,
+        "ending_3syl_entropy_norm": 0.947,
+        "max_ending_run": 2,
+        "ttr": 0.874,
+        "guiraud_r": 10.45,
+        "trigram_repetition": 0.074,
+        "banned_transitions": [],
+        "translationese_count": 0,
+        "translationese_samples": [],
+        "passive_reportese_count": 0,
+        "passive_reportese_rate": 0.0,
+        "passive_reportese_samples": [],
+        "eumseum_ratio": 0.944,
+        "eumseum_connectors_count": 0,
+        "eumseum_past_run": 2,
+        "eumseum_choppiness_flags": [
+          "eumseum_zero_connectors"
+        ],
+        "heavy_genitive_sents": 0,
+        "fake_casual_and_bows": [],
+        "orthography_warnings": 0,
+        "orthography_matches": [],
+        "register_violations": [],
+        "leaked_props_count": 0,
+        "leaked_props": [],
+        "nuanced_korean_markers": [
+          "유독"
+        ],
+        "risk_breakdown": {
+          "low_cv_penalty": 0.0,
+          "high_cv_penalty": 0.0,
+          "staccato_fragment_penalty": 0.0,
+          "comma_penalty": 6.6,
+          "ending_monotony_penalty": 0.0,
+          "banned_transitions_penalty": 0.0,
+          "translationese_penalty": 0.0,
+          "genitive_triad_penalty": 0.0,
+          "fake_casual_bow_penalty": 0.0,
+          "paragraph_symmetry_penalty": 0.0,
+          "orthography_penalty": 0.0,
+          "register_contamination_penalty": 0.0,
+          "passive_reportese_penalty": 0.0,
+          "eumseum_choppiness_penalty": 8.0,
+          "nuance_credit": -0.0,
+          "contrast_credit": -0.0
+        },
+        "ai_risk_proxy_pct": 14.6,
+        "paragraph_count": 5,
+        "paragraph_cv": 0.227,
+        "hot_sentences": [
+          {
+            "sentence_index": 4,
+            "score": 10.0,
+            "reasons": [
+              "comma_dense:6"
+            ],
+            "text": "기본 관리비에 수도, 전기, 인터넷, TV, 청소비, 공용전기, 주차비까지 줄줄이 붙어 있음."
+          },
+          {
+            "sentence_index": 16,
+            "score": 10.0,
+            "reasons": [
+              "comma_dense:2"
+            ],
+            "text": "다음에 이사 갈 땐 무조건 계약 전에 관리비 세부 내역, 포함 항목, 계절별 변동까지 확인하고 사진 남겨둘 거임."
+          }
+        ],
+        "gpt_killer_block_audit": [
+          {
+            "block": 1,
+            "chars": 79,
+            "burstiness_cv": 0.211,
+            "ultra_short_le12": 0,
+            "comma_per_100": 0.0,
+            "end_ent": 1.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 12.3
+          },
+          {
+            "block": 2,
+            "chars": 142,
+            "burstiness_cv": 0.382,
+            "ultra_short_le12": 0,
+            "comma_per_100": 5.5,
+            "end_ent": 0.75,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 18.8
+          },
+          {
+            "block": 3,
+            "chars": 122,
+            "burstiness_cv": 0.597,
+            "ultra_short_le12": 1,
+            "comma_per_100": 0.0,
+            "end_ent": 1.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 13.4
+          },
+          {
+            "block": 4,
+            "chars": 101,
+            "burstiness_cv": 0.204,
+            "ultra_short_le12": 0,
+            "comma_per_100": 0.0,
+            "end_ent": 1.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 12.9
+          },
+          {
+            "block": 5,
+            "chars": 116,
+            "burstiness_cv": 0.554,
+            "ultra_short_le12": 0,
+            "comma_per_100": 2.35,
+            "end_ent": 1.0,
+            "calques": 0,
+            "passive": 0,
+            "fake_bows": 0,
+            "ortho": 0,
+            "risk_pct": 9.3
+          }
+        ],
+        "max_block_risk_pct": 18.8
+      },
+      "edge_check": {
+        "sentences": 18,
+        "eumseum_sentence_count": 17,
+        "eumseum_ratio": 0.944,
+        "eumseum_endings": [
+          "계약함",
+          "넘어감",
+          "옴",
+          "있음",
+          "나옴",
+          "바보였음",
+          "별도였음",
+          "함",
+          "만원대임",
+          "나옴",
+          "허탈함",
+          "있었음",
+          "함",
+          "애매함",
+          "거임",
+          "따져보셈",
+          "늦음"
+        ],
+        "non_eumseum_endings": [
+          "느낌"
+        ],
+        "eum_final_syl_variety": 6,
+        "exact_eum_only_ratio": 0.278,
+        "strict_eum_syl_ratio": 0.941,
+        "max_1syl_ending_run": 2,
+        "core_connectors": {},
+        "total_core_connectors": 0,
+        "robotic_monotony_flag": false,
+        "cringe_slang_hits": {},
+        "cringe_fake_slang_flag": false,
+        "chars_total": 568,
+        "length_in_target_400_600": true,
+        "auditor_fairness_diagnostic": {
+          "base_ai_risk_pct": 14.6,
+          "ending_entropy_norm": 0.92,
+          "max_2syl_ending_run": 2,
+          "sent_endings_2syl": [
+            "약함",
+            "어감",
+            "옴",
+            "있음",
+            "나옴",
+            "였음",
+            "였음",
+            "함",
+            "대임",
+            "느낌",
+            "나옴",
+            "탈함",
+            "었음",
+            "함",
+            "매함",
+            "거임",
+            "보셈",
+            "늦음"
+          ],
+          "ending_monotony_penalty": 0.0,
+          "eumseum_choppiness_penalty": 8.0,
+          "eumseum_choppiness_flags": [
+            "eumseum_zero_connectors"
+          ],
+          "staccato_fragment_penalty": 0.0,
+          "low_cv_penalty": 0.0,
+          "high_cv_penalty": 0.0,
+          "unfair_auditor_ending_penalty": false
+        }
+      }
+    }
+  }
+}
