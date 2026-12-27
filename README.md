@@ -17,6 +17,17 @@
 
 ---
 
+> [!IMPORTANT]
+> **Positioning & Trade-Offs (Read First): Detector-Targeted Generation vs. Human Polishing**
+>
+> This protocol is built **primarily for adversarial AI-detector evasion** via **from-scratch generation** or **full structural rewrites** (completely dismantling and rebuilding sentence/paragraph skeletons) — it is **NOT** a gentle copy-editor or readability polisher for preserving your own draft's voice.
+>
+> - **Where it helps human readability:** Stripping translationese (`번역투`), English-calque commas (`그러나,`), redundant `-시키다`, `~할 수 있다` hedging, and fixing `한글 맞춤법 제47항` spacing (`8/8` zero errors on Daum Spellchecker) genuinely reduces stiff "AI flavor."
+> - **Where hard rules can feel unnatural to human readers:** Because many constraints are aggressively tuned to break detector statistics — **Top-3 canonical angle ban**, **max 2 consecutive `-습니다/-니다`**, mandatory **`10–22ch` / `14–25ch` short sentences per paragraph**, banning conventional `B2` greetings/apologies and `B1` pledge closers, disproportionate `A1` focus on one minor scene, and dispersed focal markers (`정작/막상/조차`) — over-literal execution can make the prose feel **blunt, unconventional, overly stylized, or slightly awkward** to conservative Korean readers, especially in formal `B1`/`B2` contexts.
+> - **When NOT to use this:** Do **not** feed a well-written human draft into this protocol expecting light grammar/tone smoothing; its rewrite mode intentionally discards the original structure (`4-gram Jaccard` divergence `0.86–0.88`).
+
+---
+
 ## Table of Contents
 
 - [Why Naive Korean "Humanization" Fails](#why-naive-korean-humanization-fails)
